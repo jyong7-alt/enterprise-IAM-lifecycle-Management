@@ -22,8 +22,11 @@ Future improvement
 -explore user lifecycle management in microsoft entra ID
 - study hybrid between AD and microsoft entra ID.
 
+  
+
 Microsoft MFA
 Security Defaults provide baseline identity protection, including MFA requirements for administrative accounts.
+Understood how Microsoft Entra Security Defaults provide baseline protection against account compromise and strengthen identity security.
 
 - Security Defaults status: Enabled
 - MFA protection: Provided through Security Defaults
@@ -31,7 +34,24 @@ Security Defaults provide baseline identity protection, including MFA requiremen
 - Evidence screenshot: 05-entra-security-defaults-enabled.png
 
 
-Understood how Microsoft Entra Security Defaults provide baseline protection against account compromise and strengthen identity security.
+
+
+Authentication Methods Policy Review
+Reviewed Microsoft Entra authentication methods under Protection → Authentication methods → Policies.
+
+Authentication Method 
+
+Microsoft Authenticator - Enabled 
+SMS - Disabled 
+Temporary Access Pass - Enabled 
+
+Temporary Access Pass Configuration
+Target: All users
+Purpose: Supports secure onboarding and registration of authentication methods.
+No policy settings were changed during this review.
+
+Learning Outcome
+Understood how authentication method policies control the methods available for identity verification and how Temporary Access Pass can support employee onboarding.
 
 
 
