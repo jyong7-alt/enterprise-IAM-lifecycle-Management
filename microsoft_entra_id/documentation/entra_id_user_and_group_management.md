@@ -65,6 +65,33 @@ Reviewed the authentication methods information for both test users.
 - Understood the difference between tenant authentication policies and individual user registration.
 - Practised reviewing authentication configuration without changing user settings.
 
+Microsoft Entra ID User Lifecycle Management
+
+Joiner – Employee Onboarding
+- Created a new cloud user: Michael Wong.
+- Created the account as a Member user.
+- Added the user to GG-HR-Users.
+
+Mover – Department Transfer
+- Removed Michael Wong from GG-HR-Users.
+- Added Michael Wong to GG-Finance-Users.
+- Verified the updated group memberships.
+
+Leaver – Employee Offboarding
+- Disabled Michael Wong's account.
+- Removed the account from GG-Finance-Users.
+- Requested revocation of the user's sign-in sessions.
+- Verified that the account remained present but disabled.
+- Verified that the account was no longer a member of either department group.
+
+
+- Practised Joiner, Mover and Leaver processes.
+- Applied group-based access management.
+- Practised account disabling and session revocation.
+- Verified access removal after employee departure.
+
+
+
 
 
 
