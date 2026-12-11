@@ -22,8 +22,16 @@ Future improvement
 -explore user lifecycle management in microsoft entra ID
 - study hybrid between AD and microsoft entra ID.
 
+Microsoft MFA
+Security Defaults provide baseline identity protection, including MFA requirements for administrative accounts.
+
+- Security Defaults status: Enabled
+- MFA protection: Provided through Security Defaults
+- Configuration changed: No
+- Evidence screenshot: 05-entra-security-defaults-enabled.png
 
 
+Understood how Microsoft Entra Security Defaults provide baseline protection against account compromise and strengthen identity security.
 
 
 
