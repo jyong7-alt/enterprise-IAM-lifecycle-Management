@@ -1,31 +1,23 @@
- Microsoft Entra ID Identity and Access Management
+Microsoft Entra ID – IAM Portfolio Project
 
-Project Overview
-The lab covers cloud identity administration, security group management, authentication policies, employee lifecycle management, and access reviews.
+Overview
+Practical cloud Identity and Access Management exercises using Microsoft Entra ID.
 
 Skills Demonstrated
-- Microsoft Entra ID user administration
+- Cloud user administration
 - Security group management
-- Role-Based Access Control (RBAC) concepts
-- Multi-Factor Authentication (MFA) security concepts
-- Authentication methods policy review
-- Joiner, Mover and Leaver (JML) processes
+- Role-Based Access Control concepts
+- MFA and authentication methods
+- Joiner, Mover and Leaver lifecycle management
 - Account disabling and session revocation
-- Manual IAM access reviews
-- GitHub documentation and evidence management
+- Manual access reviews
 
-Project Activities
-
-Activity / Documentation 
-
- User and group management  / documentation/entra-id-user-and-group-management.md
-Manual access review   / documentation/entra-id-manual-access-review.md
+ocumentation
+- `documentation/entra_id_user_and_group_management.md`
 
 Evidence
-Screenshots are available in the `screenshots/` directory.
+Screenshots of user management, group membership, security defaults and employee offboarding are stored in the documentation folder.
 
 Tools
 - Microsoft Entra admin center
 - GitHub
-- Microsoft Entra security groups
-
