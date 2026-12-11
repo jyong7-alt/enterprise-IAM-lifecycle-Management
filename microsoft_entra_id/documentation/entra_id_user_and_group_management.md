@@ -54,6 +54,20 @@ Learning Outcome
 Understood how authentication method policies control the methods available for identity verification and how Temporary Access Pass can support employee onboarding.
 
 
+12. User Authentication Registration Review
+
+Reviewed the authentication methods information for both test users.
+
+-David Lee Registered methods present
+-Sarah Lim Registered methods present 
+
+- Reviewed user-level authentication method information.
+- Understood the difference between tenant authentication policies and individual user registration.
+- Practised reviewing authentication configuration without changing user settings.
+
+
+
+
 
 
 
