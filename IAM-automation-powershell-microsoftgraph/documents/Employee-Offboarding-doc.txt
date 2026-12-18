@@ -1,0 +1,61 @@
+IAM Automation with PowerShell
+
+Active Directory Employee Offboarding
+
+Objective
+Automate the employee offboarding process using PowerShell and Active Directory.
+
+Lab Environment
+- Domain Controller: IAM-DC01
+- Active Directory Domain: ad.dell.test
+- Operating System: Windows Server
+- Automation Tool: PowerShell
+- Employee OU: DELL-USERS
+
+ Offboarding Tasks
+The automation script performs the following:
+- Identifies the departing employee.
+- Requests confirmation before proceeding.
+- Disables the employee's Active Directory account.
+- Retrieves the employee's security group memberships.
+- Removes non-primary security group memberships.
+- Verifies that the account is disabled.
+- Records the operation in a log file.
+
+Test Employee
+- Name: Test Offboarding
+- Username: test.offboarding
+- Department: IT
+- Test Group: GG-HR-USERS
+
+Verification Results
+
+The offboarding process completed successfully.
+
+- Employee account disabled.
+- Account Enabled attribute verified as False.
+- Membership in GG-HR-USERS removed.
+- David Lee and Alex Morgan retained their group memberships.
+- Execution result recorded in the offboarding log.
+
+Logging
+Log file location:
+
+C:\IAM-Portfolio\Stage4\Logs\Offboarding.log
+
+The log records successful operations and errors for troubleshooting.
+
+ecurity Considerations
+- Employee account is disabled rather than deleted.
+- Confirmation is required before offboarding.
+- Other employees' accounts remain unaffected.
+- Passwords are not recorded in the log.
+
+ Skills Demonstrated
+- Active Directory account deactivation.
+- PowerShell automation.
+- Security group membership removal.
+- IAM employee offboarding.
+- Account verification.
+- Logging and troubleshooting.
+
