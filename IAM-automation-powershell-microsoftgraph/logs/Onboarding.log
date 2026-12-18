@@ -1,0 +1,4 @@
+2026-12-14 20:48:53 FAILED The term 'ExistingUser' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+2026-12-14 20:57:18 FAILED Cannot validate argument on parameter 'Name'. The argument is null or empty. Provide an argument that is not null or empty, and then try the command again.
+2026-12-14 21:01:51 SUCCESS: Created alex.morgan and added to GG-HR-USERS
+2026-12-17 17:35:08 SUCCESS: Created alex.morgan and added to GG-HR-USERS
