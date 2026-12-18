@@ -1,0 +1,58 @@
+IAM Automation with PowerShell
+
+Active Directory Employee Onboarding
+
+Objective
+Automate the creation of employee accounts in Active Directory using PowerShell.
+
+Lab Environment
+- Operating System: Windows Server
+- Active Directory Domain: ad.dell.test
+- Domain Controller: IAM-DC01
+- PowerShell: Windows PowerShell
+- User OU: DELL-USERS
+
+Automation Tasks
+The onboarding script performs the following tasks:
+- Collects employee information.
+- Creates a new Active Directory user account.
+- Enables the account.
+- Sets the employee's department.
+- Requires a password change at the next logon.
+- Adds the employee to the appropriate security group.
+- Records the operation in a log file.
+
+Test Employee
+- Name: Alex Morgan
+- Username: alex.morgan
+- Department: HR
+- Security Group: GG-HR-USERS
+- Account Status: Enabled
+
+Verification Results
+The account was verified using Get-ADUser.
+The Department attribute was confirmed as HR.
+The employee's membership in GG-HR-USERS was also verified.
+
+Logging
+Log file location:
+C:\IAM-Portfolio\Stage4\Logs\Onboarding.log
+
+The log records successful operations and troubleshooting attempts.
+
+Skills Demonstrated
+- PowerShell scripting
+- Active Directory user provisioning
+- Security group management
+- User attribute management
+- Account verification
+- Error handling and logging
+
+Security Considerations
+- Initial passwords are entered securely.
+- Passwords are not included in the log.
+- New employees are assigned to the appropriate security group.
+- Password changes are required at first logon.
+
+Result
+The employee onboarding process was successfully tested. Alex Morgan's account was created, enabled, assigned to the HR security group, and verified.
