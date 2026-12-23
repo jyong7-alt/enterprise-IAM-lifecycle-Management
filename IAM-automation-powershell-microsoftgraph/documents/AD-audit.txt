@@ -1,0 +1,38 @@
+
+ACTIVE DIRECTORY ACCESS AUDITING
+
+1. OBJECTIVE
+Perform an Active Directory access audit to review user
+accounts, account status, and security group memberships.
+
+2. ENVIRONMENT
+Domain: ad.dell.test
+Platform: Windows Server
+Tool: PowerShell ActiveDirectory Module
+
+3. AUDIT ACTIVITIES
+- Retrieved Active Directory user accounts.
+- Reviewed enabled and disabled account status.
+- Collected department and last logon information.
+- Counted additional group memberships.
+- Exported user audit results to CSV.
+- Retrieved security group membership information.
+- Exported group membership results to CSV.
+
+4. FINDINGS
+- Identified enabled and disabled user accounts.
+- Verified HR and Finance group memberships.
+- Identified an unexpected HR group membership
+  for the Test Offboarding account.
+- Removed the test account from GG-HR-USERS.
+- Verified that the account retained only Domain Users.
+
+5. REPORTS GENERATED
+AD-User-Audit.csv
+AD-Group-Membership-Audit.csv
+
+6. SECURITY OUTCOME
+The audit demonstrated how to identify unexpected
+group memberships and verify access removal after
+employee offboarding.
+
