@@ -1,0 +1,115 @@
+
+AUTOMATED IAM ACCESS REVIEW AND COMPLIANCE REPORTING
+
+PROJECT OBJECTIVE
+The objective of this project is to automate Active Directory access reviews using PowerShell.
+The script checks user account status, department information and expected security group membership. It generates a CSV report to support IAM compliance monitoring and access governance.
+
+2. ENVIRONMENT
+
+Platform: Windows Server
+Directory Service: Active Directory Domain Services
+Domain: ad.dell.test
+Automation Tool: Windows PowerShell
+PowerShell Module: ActiveDirectory
+
+3. ACCESS CONTROL RULES
+
+The following department-to-group mappings were configured:
+
+HR:
+Expected security group: GG-HR-USERS
+
+Finance:
+Expected security group: GG-FINANCE-USERS
+
+4. ACCESS REVIEW PROCESS
+
+The PowerShell script performs the following tasks:
+
+- Retrieves Active Directory user accounts.
+- Checks whether each account is enabled or disabled.
+- Reads the user's department information.
+- Retrieves direct security group memberships.
+- Compares department information against expected group membership.
+- Identifies accounts requiring further review.
+- Identifies the built-in Administrator account separately.
+- Exports the review results into a CSV report.
+
+5. ACCESS REVIEW CLASSIFICATION
+
+COMPLIANT:
+The enabled account has the expected department security group membership.
+
+DISABLED ACCOUNT:
+The account is disabled in Active Directory.
+
+PRIVILEGED ACCOUNT - SEPARATE REVIEW:
+The built-in Administrator account is identified separately because it has privileged group memberships and requires a dedicated privileged access review.
+
+REVIEW REQUIRED:
+The account requires further investigation, such as missing department information.
+
+NON-COMPLIANT:
+The expected department security group membership is missing.
+
+6. ACCESS REVIEW RESULTS
+
+The final report generated the following results:
+
+Privileged Account - Separate Review: 1
+Disabled Accounts: 7
+Compliant Accounts: 3
+
+Total Accounts Reviewed: 11
+
+7. PRIVILEGED ACCOUNT REVIEW
+
+The built-in Administrator account was identified as a privileged account.
+
+Its group memberships include:
+
+- Administrators
+- Schema Admins
+- Enterprise Admins
+- Domain Admins
+- Group Policy Creator Owners
+- Domain Users
+
+The account was not modified or disabled.
+
+A separate privileged access review is required to assess whether these permissions remain appropriate.
+
+8. REPORT OUTPUT
+
+Report filename:
+IAM-Access-Review.csv
+
+Report location:
+C:\IAM-Portfolio\Stage4\Reports\IAM-Access-Review.csv
+
+PowerShell script:
+04-IAM-Access-Review.ps1
+
+9. SECURITY AND AUDIT CONSIDERATIONS
+
+This project demonstrates automated access review and compliance reporting in a controlled lab environment.
+
+The script performs read-only access checks and generates a report. It does not automatically remove permissions, disable accounts or change group memberships.
+
+The current review checks expected department group membership. It does not independently identify every unnecessary or excessive group membership.
+
+Privileged accounts and service accounts should receive additional dedicated reviews.
+
+10. SKILLS DEMONSTRATED
+
+- Active Directory administration
+- PowerShell scripting
+- Role-based access control concepts
+- Security group membership verification
+- IAM access reviews
+- Compliance reporting
+- Privileged account identification
+- CSV report generation
+- Identity governance fundamentals
+
