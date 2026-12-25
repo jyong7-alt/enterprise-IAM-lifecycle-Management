@@ -1,0 +1,155 @@
+
+SECURITY AND RISK ANALYSIS
+
+1. PROJECT OBJECTIVE
+
+The objective of this project is to perform automated security risk analysis on Active Directory user accounts using PowerShell.
+
+The script identifies potential identity security risks by reviewing account status, department information and direct security group memberships.
+
+2. ENVIRONMENT
+
+Platform: Windows Server
+Directory Service: Active Directory Domain Services
+Domain: ad.dell.test
+Automation Tool: Windows PowerShell
+PowerShell Module: ActiveDirectory
+
+3. SECURITY CHECKS
+
+The PowerShell script performs the following checks:
+
+- Identifies enabled accounts with privileged group memberships.
+- Identifies disabled accounts retaining direct group memberships.
+- Identifies accounts with missing department information.
+- Retrieves direct Active Directory group memberships.
+- Assigns a risk classification.
+- Generates a CSV security risk report.
+
+4. PRIVILEGED GROUPS MONITORED
+
+The following groups are monitored:
+
+- Domain Admins
+- Enterprise Admins
+- Schema Admins
+- Administrators
+- Group Policy Creator Owners
+
+5. RISK CLASSIFICATION
+
+HIGH:
+An enabled account has membership in one or more monitored privileged groups.
+
+MEDIUM:
+A disabled account retains direct group memberships, or an account has missing department information.
+
+LOW:
+No risk was identified by the configured checks.
+
+These classifications are automated indicators and require human review before making security decisions.
+
+6. SECURITY RISK ANALYSIS RESULTS
+
+Total accounts analysed: 11
+
+HIGH RISK: 1
+MEDIUM RISK: 6
+LOW RISK: 4
+
+7. HIGH-RISK FINDING
+
+Account: Administrator
+Username: Administrator
+Account Enabled: True
+
+Privileged group memberships identified:
+
+- Group Policy Creator Owners
+- Domain Admins
+- Enterprise Admins
+- Schema Admins
+- Administrators
+
+Finding:
+Enabled account has privileged group membership.
+
+Assessment:
+The built-in Administrator account has powerful domain privileges. Its membership is expected in this lab environment, but it requires a separate privileged access review.
+
+No account or group membership changes were performed.
+
+8. MEDIUM-RISK FINDINGS
+
+Guest:
+Disabled built-in account with Guests group membership.
+
+krbtgt:
+Disabled built-in account with membership in Denied RODC Password Replication Group.
+
+John Tan:
+Disabled account with missing department information.
+
+Michael Wong:
+Disabled account with missing department information.
+
+David:
+Disabled account with missing department information.
+
+David Lee:
+Disabled account with missing department information.
+
+Assessment:
+These findings require contextual review. The built-in accounts have expected special roles, while the four disabled accounts have no direct group memberships shown in the report.
+
+9. LOW-RISK ACCOUNTS
+
+Sarah Lim:
+Enabled, Finance department.
+
+David Lee (david.lee):
+Enabled, HR department.
+
+Alex Morgan:
+Enabled, HR department.
+
+Test Offboarding:
+Disabled, IT department.
+
+No risk was identified for these accounts by the configured checks.
+
+10. REPORT OUTPUT
+
+PowerShell script:
+05-IAM-Security-Risk-Analysis.ps1
+
+CSV report:
+IAM-Security-Risk-Analysis.csv
+
+Report location:
+C:\IAM-Portfolio\Stage4\Reports\IAM-Security-Risk-Analysis.csv
+
+11. SECURITY AND AUDIT LIMITATIONS
+
+This project is a controlled Active Directory lab exercise.
+
+The script performs read-only checks and does not modify accounts or group memberships.
+
+The analysis checks direct group memberships only. It does not fully assess nested group membership, resource permissions, all privileged roles or actual business authorization.
+
+A LOW classification does not guarantee that an account is completely secure.
+
+Further investigation and human approval are required before remediation.
+
+12. SKILLS DEMONSTRATED
+
+- Active Directory security auditing
+- PowerShell automation
+- Privileged account identification
+- Security group membership analysis
+- IAM risk classification
+- Identity governance
+- Compliance monitoring
+- CSV report generation
+- Security findings documentation
+
