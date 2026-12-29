@@ -1,0 +1,93 @@
+Microsoft Entra ID User Inventory and Reporting
+
+Project Overview
+
+This exercise demonstrates how to use Microsoft Graph PowerShell to retrieve Microsoft Entra ID user information and generate an automated user inventory report.
+
+The objective is to demonstrate practical IAM administration, identity visibility, account auditing, and PowerShell automation.
+
+Environment
+
+- Platform: Microsoft Entra ID
+- Automation: PowerShell 5.1
+- Module: Microsoft.Graph.Authentication 2.42.0
+- Module: Microsoft.Graph.Users 2.42.0
+- Module: Microsoft.Graph.Groups 2.42.0
+- Authentication: Delegated authentication using device code
+- Authentication application: Microsoft Graph Command Line Tools
+
+Permissions
+
+The following delegated Microsoft Graph permissions were used:
+
+- User.Read.All
+- Group.Read.All
+
+These permissions were used for read-only directory inspection. No user accounts or group memberships were modified.
+
+Automation Script-
+
+Script filename:
+
+Entra-ID-User-Inventory.ps1
+
+Script location:
+
+C:\IAM-Portfolio\Stage5\Scripts\
+
+The script performs the following operations:
+
+1. Checks the Microsoft Graph connection.
+2. Retrieves all Entra ID user accounts.
+3. Collects display name, user principal name, account status, user type, and department.
+4. Exports the collected information into a CSV file.
+5. Displays the total number of retrieved accounts.
+
+Report Output
+
+Report filename:
+
+Entra-ID-User-Inventory.csv
+
+Report location:
+
+C:\IAM-Portfolio\Stage5\Reports\
+
+Results
+
+Total accounts retrieved: 5
+
+- Enabled accounts: 4
+- Disabled accounts: 1
+- Member accounts: 5
+
+The inventory identified several accounts with missing Department attributes.
+
+This represents a potential identity-data quality issue that should be reviewed by an IAM administrator.
+
+Security Considerations
+
+- The exercise used read-only Microsoft Graph operations.
+- No account passwords or authentication secrets were stored in the script.
+- Device code authentication was used.
+- The report contains personal identity information and should not be published publicly without sanitisation.
+- Microsoft Graph permissions should follow the principle of least privilege.
+
+Limitations
+
+- The report reflects the directory data available when the script was executed.
+- Missing department values require further investigation.
+- AccountEnabled status alone does not establish whether an account is compliant.
+- This exercise does not analyse sign-in activity or access permissions.
+
+Learning Outcomes
+
+This exercise demonstrates practical experience with:
+
+- Microsoft Graph PowerShell SDK installation.
+- Delegated authentication.
+- Entra ID user retrieval.
+- IAM inventory reporting.
+- CSV report generation.
+- Read-only identity auditing.
+- PowerShell automation.
