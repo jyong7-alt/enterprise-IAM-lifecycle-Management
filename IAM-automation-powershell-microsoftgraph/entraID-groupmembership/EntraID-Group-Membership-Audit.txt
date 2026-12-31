@@ -1,0 +1,67 @@
+Entra ID Group Membership Auditing
+
+## 1. Objective
+Develop a read-only PowerShell automation script using Microsoft Graph to retrieve Microsoft Entra ID groups and audit their membership.
+
+## 2. Environment
+- Platform: Microsoft Entra ID
+- Automation: PowerShell
+- API: Microsoft Graph PowerShell SDK
+- Authentication: Delegated authentication using device code
+- Permission: Group.Read.All
+- Access type: Read-only
+
+## 3. Script
+`03-Entra-ID-Group-Membership-Audit.ps1`
+
+The script:
+- Retrieves all Entra ID groups.
+- Retrieves members of each group.
+- Records group names and group IDs.
+- Records member display names, UPNs and object IDs.
+- Identifies groups with no members.
+- Exports the results to CSV.
+
+## 4. Audit Results
+
+Five groups were audited.
+
+Group & Result 
+
+GG-FINANCE-USERS / sarah lim 
+GG-HR-USERS / David Lee 
+IT Lab Administrators / No members 
+Helpdesk / No members 
+GG-IT-ADMINS / No members 
+
+Total groups audited: 5
+
+Groups with members: 2
+
+Groups without members: 3
+
+## 5. Output Report
+`Entra-ID-Group-Membership-Audit.csv`
+
+Location:
+`C:\IAM-Portfolio\Stage5\Lesson3\Reports\`
+
+## 6. Security Considerations
+- The script performs read-only operations.
+- It does not add or remove group members.
+- It does not modify user accounts or permissions.
+- Group membership should be reviewed against the organisation's access requirements.
+- Empty groups should be investigated to determine whether they are still required.
+
+## 7. Limitations
+- This report retrieves direct group membership.
+- It does not expand nested group memberships.
+- It does not evaluate application permissions or resource-level access.
+- The audit reflects membership at the time the script was executed.
+
+## 8. Learning Outcomes
+- Used Microsoft Graph to retrieve Entra ID groups.
+- Retrieved direct group membership.
+- Automated group membership auditing using PowerShell.
+- Exported audit results to CSV.
+- Identified groups with no members for further review.
