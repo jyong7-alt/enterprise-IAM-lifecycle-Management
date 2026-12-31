@@ -1,0 +1,54 @@
+# Entra ID IAM Compliance Reporting
+**IAM Portfolio — Stage 5, Lesson 5**
+
+## 1. Objective
+Automate basic IAM compliance checks and group inventory reporting using Microsoft Graph PowerShell.
+
+## 2. Technologies
+- Microsoft Entra ID
+- Microsoft Graph PowerShell SDK
+- Windows PowerShell 5.1
+- CSV reporting
+
+## 3. Audit Scope
+- User account status
+- Enabled and disabled accounts
+- Missing Department information
+- Group inventory
+- Security-enabled and mail-enabled group properties
+
+## 4. User Compliance Results
+
+| Metric | Result |
+|---|---:|
+| Total users | 5 |
+| Enabled users | 4 |
+| Disabled users | 1 |
+| Users requiring review | 5 |
+
+All five users were flagged because their Department information was missing. Michael Wong was additionally flagged because the account is disabled.
+
+## 5. Group Inventory Results
+Five security groups were retrieved:
+- GG-FINANCE-USERS
+- GG-HR-USERS
+- IT Lab Administrators
+- Helpdesk
+- GG-IT-ADMINS
+
+All five groups were SecurityEnabled = True and MailEnabled = False.
+
+## 6. Generated Reports
+- `Entra-ID-User-Compliance.csv`
+- `Entra-ID-Group-Inventory.csv`
+- `Entra-ID-Compliance-Summary.txt`
+
+## 7. Security and Limitations
+- The script performs read-only auditing.
+- No user accounts or groups were modified.
+- Sign-in activity and group membership appropriateness were not evaluated.
+- Missing Department information is a review finding, not proof of unauthorized access.
+- Group inventory does not establish whether group permissions are appropriate.
+
+## 8. Conclusion
+The automated compliance report successfully retrieved five Entra ID users and five groups. It identified five accounts requiring review and generated three report files for IAM administrative review.
