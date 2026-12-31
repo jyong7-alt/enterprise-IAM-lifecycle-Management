@@ -1,0 +1,41 @@
+Entra ID Account Status Audit
+IAM Portfolio - Stage 5, Lesson 4
+
+OBJECTIVE
+Analyse Microsoft Entra ID user account status and identify
+accounts requiring administrative review.
+
+AUDIT SCOPE
+- Display name
+- User principal name
+- Account enabled status
+- User type
+- Department information
+- Basic account status findings
+
+AUDIT RESULTS
+Total accounts: 5
+Enabled accounts: 4
+Disabled accounts: 1
+Review required: 4
+
+KEY FINDINGS
+1. Four enabled accounts have missing Department information.
+2. Michael Wong's account is disabled and requires review.
+3. No accounts were modified by the audit.
+
+LIMITATIONS
+Sign-in activity was not included because the
+AuditLog.Read.All Microsoft Graph permission was not granted.
+
+This report analyses account status only. It does not
+confirm whether accounts have recently signed in.
+
+SECURITY
+The script uses Microsoft Graph delegated read permissions.
+It performs read-only account auditing.
+
+CONCLUSION
+The audit successfully retrieved five Entra ID accounts
+and identified one disabled account and four accounts
+requiring review due to missing Department information.
